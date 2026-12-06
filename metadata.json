@@ -1,0 +1,6 @@
+{
+  "name": "Dragon Ball Z: Ultimate Saiyajin",
+  "description": "RPG de ação 2D em estilo anime com mundo aberto, combate em tempo real, transformações Saiyajin e campanha na saga de Majin Boo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
